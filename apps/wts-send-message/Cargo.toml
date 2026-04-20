@@ -1,0 +1,7 @@
+[package]
+name = "wts-send-message"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+windows.workspace = true

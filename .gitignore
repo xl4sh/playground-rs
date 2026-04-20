@@ -1,0 +1,31 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Windows binaries and debug symbols
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.obj
+*.ilk
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Editor and IDE settings
+.idea/
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
